@@ -1,0 +1,1 @@
+# Como un tipo de usuario quiero hacer que este programa cumpla con mis expectativas tales como que todas las personas que tengan dificultades en sus actividades puedan solucionar estas dificultades que tal vez con el profesor no pudo entender bien
